@@ -1,0 +1,109 @@
+.register-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #111 0%, #2f2f2f 100%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 24px;
+}
+
+.register-card {
+    width: 100%;
+    max-width: 620px;
+
+    background-color: white;
+    border-radius: 26px;
+
+    padding: 42px;
+
+    box-shadow: 0 12px 35px rgba(0,0,0,0.28);
+}
+
+.register-title {
+    text-align: center;
+    font-size: 36px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.register-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 32px;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.register-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.register-input {
+    padding: 14px 16px;
+
+    border: 1px solid #ddd;
+    border-radius: 12px;
+
+    font-size: 16px;
+    outline: none;
+}
+
+.register-input:focus {
+    border-color: #111;
+}
+
+.register-button {
+    margin-top: 10px;
+
+    padding: 15px;
+
+    border: none;
+    border-radius: 12px;
+
+    background-color: #111;
+    color: white;
+
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.register-button:hover {
+    background-color: #333;
+}
+
+.login-text {
+    text-align: center;
+    margin-top: 26px;
+    color: #666;
+}
+
+.login-link {
+    color: #111;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .register-card {
+        padding: 28px;
+    }
+
+    .register-row {
+        grid-template-columns: 1fr;
+    }
+}
